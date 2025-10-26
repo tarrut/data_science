@@ -1,0 +1,7 @@
+# choose a db config from the `db/` group
+defaults:
+  - db: postgres
+  - _self_
+
+data:
+  batch_size: 32
